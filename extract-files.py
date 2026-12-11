@@ -19,7 +19,10 @@ from extract_utils.main import (
 
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
-    'libcameraopt': lambda lib, partition, *args, **kwargs: f'{lib}_miuicamera'
+    (
+        'libcameraopt',
+        'vendor.xiaomi.hardware.quickcamera-V1-ndk',
+    ): lambda lib, partition, *args, **kwargs: f'{lib}_miuicamera'
     if partition == 'system_ext'
     else lib,
 }
