@@ -32,6 +32,11 @@ namespace_imports = [
 ]
 
 blob_fixups: blob_fixups_user_type = {
+    (
+        'system_ext/lib64/libcamera_algoup_jni.xiaomi.so',
+        'system_ext/lib64/libcamera_mianode_jni.xiaomi.so',
+    ): blob_fixup()
+        .add_needed('libmedia_jni_utils_shim_miuicamera.so'),
     'system_ext/lib64/libcameraopt_jni.so': blob_fixup()
         .add_needed('libprocessgroup_shim_miuicamera.so'),
 }  # fmt: skip

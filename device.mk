@@ -14,6 +14,7 @@ PRODUCT_COPY_FILES += \
 
 # Shims
 PRODUCT_PACKAGES += \
+    libmedia_jni_utils_shim_miuicamera \
     libprocessgroup_shim_miuicamera
 
 # Soong namespaces
