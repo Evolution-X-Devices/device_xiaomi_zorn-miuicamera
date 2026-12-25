@@ -1,3 +1,5 @@
 allow priv_app_36 hal_aidlbgservice_service:service_manager find;
 binder_call(priv_app_36, hal_aidlbgservice)
 binder_call(hal_aidlbgservice, priv_app_36)
+
+get_prop(priv_app_36, vendor_audio_prop)
