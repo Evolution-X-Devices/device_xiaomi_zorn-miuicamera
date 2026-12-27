@@ -5,6 +5,10 @@
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
           package="com.android.camera.overlay.zorn">
+    <!-- The camera only declares gallery_logo_8k as overlayable. This is not enforced on
+         preinstalled non-vendor overlays that target a version older than Q. -->
+    <uses-sdk android:targetSdkVersion="28" />
+
     <overlay android:targetPackage="com.android.camera"
              android:isStatic="true"
              android:priority="100" />
